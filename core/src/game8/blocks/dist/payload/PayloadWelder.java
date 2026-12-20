@@ -1,4 +1,4 @@
-package game8.world.blocks.dist.payloads;
+package game8.blocks.dist.payload;
 
 import mindustry.world.*;
 import mindustry.gen.Building;
@@ -8,7 +8,5 @@ public class PayloadWelder extends Block {
         super(name);
     }
     
-    public class PayloadWelderBuild extends Building {
-        public PayloadWelder block;
-    }
+    public class PayloadWelderBuild extends Building {}
 }

@@ -9,7 +9,5 @@ public class PressureJunction extends Block {
         super(name);
     }
 
-    public class PressureJunctionBuild extends Building {
-        public PressureJunction block;
-    }
+    public class PressureJunctionBuild extends Building {}
 }

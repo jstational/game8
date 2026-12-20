@@ -11,7 +11,11 @@ public class PressureSource extends Block {
     public class PressureSourceBuild extends Building {
         public PressureSourceBuild block;
 
-        private float minOutputPressure, maxOutputPressure;
+        public float minOutputPressure;
+        public float maxOutputPressure;
+
+        public float interval;
+
         private boolean outMax;
 
         public float getGenPressure() {

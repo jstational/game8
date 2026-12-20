@@ -1,4 +1,4 @@
-package game8.world.blocks.dist.payloads;
+package game8.blocks.dist.payload;
 
 import mindustry.gen.Building;
 import arc.graphics.g2d.TextureRegion;
@@ -15,7 +15,5 @@ public class PayloadCrane extends Block {
         super(name);
     }
 
-    public class PayloadCraneBuild extends Building {
-        public PayloadCrane block;
-    }
+    public class PayloadCraneBuild extends Building {}
 }

@@ -2,15 +2,15 @@
     "name": "g8",
 
     "displayName": "game8",
-    "author": "jstational",
-    "version": "0dev",
-    "description": "elsewhere",
-    "subtitle": "",
+    "author": "",
+    "version": "0",
+    "description": "is the residual residue of the byproduct of the residue still the residue of the residue?",
+    "subtitle": "residual talk",
 
     "hidden": true,
-    "minGameVersion": "160.7",
+    "minGameVersion": "160.8",
 
     "java": true,
-    "main": "g8.Game8",
+    "main": "g8.Mod",
     "hideBrowser": true
 }
